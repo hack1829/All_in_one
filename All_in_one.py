@@ -181,10 +181,7 @@ def hydra_tool():
         print("❌ Hydra not installed. Run: pkg install hydra")
     except Exception as e:
         print(f"⚠️ Error: {e}")
-#=====================================================
-#                   user finder  
-#                      O S I N T 
-#=====================================================
+
 # =============================================
 #       TOOL 7: USER FINDER (OSINT)
 # =============================================
@@ -293,11 +290,10 @@ def show_menu():
     print("[4]  IP Logger (Simulation)")
     print("[5]  SQLmap")
     print("[6]  Hydra (Password Cracker)")
-    print("[7]  UserFinder test")
-    print("[8]  Update Tools (git pull)")
+    print("[7]  User Finder (OSINT)")        
+    print("[8]  Update Tools (git pull)")     
     print("[0]  Exit")
     print("=" * 60)
-
 # =============================================
 #       UPDATE TOOLS
 # =============================================
