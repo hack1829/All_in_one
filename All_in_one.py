@@ -299,10 +299,9 @@ def show_menu():
 # =============================================
 def update_tools():
     print("\n📦 Updating tools...")
-    subprocess.run(["git", "pull"])
+    # subprocess.run(["git", "pull"])
     subprocess.run(["pip", "install", "-r", "requirements.txt", "--upgrade"])
     print("✅ Update complete.")
-
 # =============================================
 #       MAIN LOOP
 # =============================================
@@ -328,7 +327,9 @@ def main():
         elif choice == "6":
             hydra_tool()
         elif choice == "7":
-            update_tools()
+           user_finder()       
+        elif choice == "8":
+           update_tools()      
         else:
             print("❌ Invalid choice.")
 
