@@ -52,7 +52,7 @@ The author assumes **NO responsibility** for any misuse or damage caused by this
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/All_in_one.git
+git clone https://github.com/hack1829/All_in_one.git
 cd All_in_one
 or 
 cd ~/All_in_one
